@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@800&amp;display=swap');
+      .glyph {
+        font-family: 'JetBrains Mono', monospace, -apple-system, sans-serif;
+        font-size: 84px;
+        font-weight: 800;
+        fill: #ffffff;
+        letter-spacing: -2.5px;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+    </style>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="#09090b"/>
+  <rect x="4" y="4" width="184" height="184" rx="38" fill="none" stroke="#27272a" stroke-width="3.5"/>
+  <text x="96" y="93" class="glyph">Dx</text>
+</svg>
