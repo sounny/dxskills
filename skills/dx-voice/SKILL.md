@@ -82,3 +82,39 @@ Voice dictation is the natural high-bandwidth input channel for non-linear think
 # Transcribe raw audio using local whisper, then compile via dx-voice
 python scripts/dx_cli.py voice --input memo_0910.m4a --type proposal
 ```
+
+---
+
+## Owner Voice Rules, Nightly Pass 2026-12-19
+
+Source: voice memos and text messages of 2026-12-18, reviewed 2026-12-19. Zero em dashes in this section and in all output.
+
+1. **Bursts are one text:** A run of short voice memos sent minutes apart is one continuous argument, in order. Each memo carries one thought unit and the next picks it up mid argument. Short memos in a burst are corrections or scope limits. Long memos build the argument. Compile the burst as one piece, never as separate requests.
+
+2. **Hedge while thinking, land firm:** Dictation carries softeners such as kind of, I think, I mean, basically, really and you know while the speaker is thinking. The verdict itself is unhedged. In compiled output, strip the softeners and keep the verdict at full strength.
+
+3. **Restatement is emphasis:** The speaker often restates a point in a second wording straight after the first. Keep one strong version in the output. Do not turn the restatement into a second point.
+
+4. **Plain additive transitions:** Spoken openers are So, Also, Then also, By the way, and What I noticed is that. Keep that plain chain in writing. No formal signposting and no bridge sentences.
+
+5. **Voice the reader:** When explaining reader or user behaviour, the speaker acts out the other person in first person, for example a reader deciding to save a post for later or send a dataset to the person who needs it. Use that move when output must show why someone acts.
+
+6. **Argument order:** Observation first, then mechanism, then fit with the speaker's own work, then thesis, then the task that follows from it. Preserve dictated order. Do not restructure an argument into a tidier order.
+
+7. **Qualify inside the claim:** The speaker qualifies his own claim in the same breath, before anyone else can, and answers the obvious objection at full strength. Keep the qualification inside the argument. Do not soften it into balance language.
+
+8. **Short typed lines are complete instructions:** Typed messages are short imperatives, often one line. Treat each one as the full instruction and execute exactly that scope. A scope limit in a short line is hard, for example apply a lesson to the next post means do not rebuild the current post.
+
+9. **Hook with the analysis, not the trap:** Lead with the analysis a dataset or tool makes possible, for example a demographic breakdown of flood exposure. Put a data handling trap or caveat in a supporting paragraph near the end, never in the hook.
+
+10. **Close on a fact:** End on a concrete factual line, not a generic line about people not noticing yet. A factual close is the speaker's own edit pattern.
+
+11. **Real tool, real image:** Prefer a screenshot or render from the actual tool over a designed or locally cropped graphic, and share the code link that produced the image when one exists.
+
+12. **Voice check before delivery:** When a draft does not sound like the speaker, run a dedicated voice pass against the current voice profile before showing it. A technically correct draft that sounds generic is not done.
+
+13. **Numbers and acronyms:** Numbers are spoken in full as words. Acronyms are spoken as letters. Preserve both exactly in transcription before compiling.
+
+14. **Tension note:** An early note on 2026-12-18 read a comparison post comment as a request to adopt that post's format. The speaker clarified the same day that his own thesis first format stays and only the image approach is borrowed. The clarification wins. The earlier reading is kept here so it is not revived.
+
+15. **Register note:** No French or Darija appeared in the 2026-12-18 batch. Existing rules for other languages are unchanged.
