@@ -118,3 +118,31 @@ Source: voice memos and text messages of 2026-12-18, reviewed 2026-12-19. Zero e
 14. **Tension note:** An early note on 2026-12-18 read a comparison post comment as a request to adopt that post's format. The speaker clarified the same day that his own thesis first format stays and only the image approach is borrowed. The clarification wins. The earlier reading is kept here so it is not revived.
 
 15. **Register note:** No French or Darija appeared in the 2026-12-18 batch. Existing rules for other languages are unchanged.
+
+---
+
+## Owner Voice Rules, Nightly Pass 2026-12-20
+
+Source: text messages of 2026-12-19 across the main chat and the WhatsApp chat, reviewed 2026-12-20. No new voice memos arrived in this window, so this pass rests on typed messages only. Zero em dashes in this section and in all output.
+
+16. **Stepwise steering:** Typed chat arrives as a chain of short single step instructions. The speaker gives one step, reads the result, then gives the next step. Worked examples from 2026-12-19 are a refund pursued in five short steps and a consortium reshaped in six short corrections. Do not ask for a full brief up front. Act on the step given, report the result plainly, and wait for the next step.
+
+17. **Approval plus conditions:** An approval often carries its conditions in the same line, for example yes, but make sure the keyword is in the hook and get a good image. The conditions are part of the instruction, not commentary. An approval worded as post it as is means publish the exact text with no further edits.
+
+18. **Close outreach in text, no call pitch:** The speaker corrected a draft on 2026-12-19 that closed by proposing a short call. His correction, in substance, is that the exchange stays in text and the other person can answer by message. Remove call proposals from outreach drafts he sends. Close by inviting a reply in the same channel.
+
+19. **Anti style for posts:** The speaker rejected a thought leader style post on 2026-12-19 and named the parts he rejects. No personal anecdote opener, no one line paragraphs chopped for drama, no catchy metaphor standing in for the argument, no closing question to the audience, and no hashtag block at the end. Posts state the thesis, prove it with numbers, and close on the substance.
+
+20. **A shared link is a topic, not a format:** When the speaker sends a link and says he should post something like it but in his style, take the topic and leave the other writer's format behind. His own addition on 2026-12-19 is a series built the same way, classic river images in the style of Da Vinci, rebuilt one river per post from real river data. The pattern is a familiar visual idea rebuilt from real data, in his thesis first format.
+
+21. **The long dictated brief:** A big task arrives as one long run on paragraph. People are named by description when the name is not at hand, for example the contact at a partner university he has been chatting with, and institution names come in spoken order. Resolve each referent from context and records. Keep his argument order. Do not ask him to spell out a name that the record already holds.
+
+22. **Fragments are complete answers:** After a long brief, follow ups arrive as fragments. A bare name plus an affiliation is a complete selection. A short negated fragment settles a premise and closes that question. Treat each fragment as a full instruction and apply it at once.
+
+23. **Read past slips:** Typed messages carry uncorrected typos, missing punctuation, and questions that end with a full stop. A French spelling can surface inside an English word. Hedged identification, for example some kind of game, the cat one, I think, is a lookup task, not a request for clarification. Map a garbled name to the known person from context and never take the garble literally.
+
+24. **Piggyback scope:** A line that begins with also while you are on a named site or task extends the running task. It is not a new request and it does not reopen the plan. Add the extra capture or check to the work already running.
+
+25. **Register note:** No Darija appeared on 2026-12-19. French appears only as institutional names typed in lower case and as one accented French spelling inside an English word. Existing rules for other languages are unchanged.
+
+26. **Uncertain item:** One line on 2026-12-19 reads as do forget the image, where the context and the follow up work show the intent was the opposite, that the post must carry its image in the house design style. The literal wording is not used as a rule. The durable point is that a page post ships with its designed image, in that page's design style.
