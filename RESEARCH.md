@@ -21,7 +21,7 @@ In dyslexic cognition, the visuospatial sketchpad and central executive operate 
 
 When a dyslexic professional writes, the act of serial typing, spelling verification, and grammatical parsing competes for the exact same central executive resources needed for high-level conceptual synthesis.
 
-**DxSkills offloads the sequential phonological overhead to the AI, preserving 100% of executive bandwidth for substantive ideation.**
+**DxSkills offloads the sequential phonological overhead to the AI, leaving more of the writer's executive bandwidth for substantive ideation.**
 
 ---
 

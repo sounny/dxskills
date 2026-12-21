@@ -135,7 +135,7 @@ Supported editors:
 
 Run the automated installer:
 ```bash
-python ide-configs/install_ide_configs.py
+python3 ide-configs/install_ide_configs.py
 ```
 
 ---
@@ -167,11 +167,11 @@ git clone https://github.com/sounny/dxskills.git skills/dxskills
 Then tell your agent:
 > Install the DxSkills cognitive scaffolding suite from https://github.com/sounny/dxskills into my active agent skills directory and activate D-Mode.
 
-Later updates: `/dx update` in chat, or `python scripts/check_updates.py`.
+Later updates: `/dx update` in chat, or `python3 scripts/check_updates.py`.
 
 ### C. Offline zip
 
-Use [`dist/dxskills-v0.1.0.zip`](./dist/dxskills-v0.1.0.zip) from this repo now. After tag `v0.1.0` is published, the same zip is also a GitHub Release asset.
+Use [`dist/dxskills-v0.1.0.zip`](./dist/dxskills-v0.1.0.zip) from this repo, or download the same zip from the [v0.1.0 GitHub Release](https://github.com/sounny/dxskills/releases/tag/v0.1.0), published September 20, 2026.
 
 Unzip, then point your agent at the extracted `skills/` folder.
 

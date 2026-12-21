@@ -77,6 +77,12 @@ Voice dictation is the natural high-bandwidth input channel for non-linear think
 
 ### Example Command Flow
 ```bash
-# Transcribe raw audio using local whisper, then compile via dx-voice
-python scripts/dx_cli.py voice --input memo_0910.m4a --type proposal
+# Clean a transcript you paste in. This command reads transcript text, not audio.
+python3 scripts/dx_cli.py voice "Um, so we should ship the notes on Friday."
+
+# Compile a transcript file with the dx-voice script
+python3 skills/dx-voice/scripts/voice_transcribe.py --input transcript.txt
+
+# Transcribe an audio file with the same script (needs faster-whisper installed)
+python3 skills/dx-voice/scripts/voice_transcribe.py --input memo_0910.m4a
 ```

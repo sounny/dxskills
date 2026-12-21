@@ -435,7 +435,7 @@
 
             <div class="pt-6 mt-6 border-t border-mono-100 dark:border-mono-800 text-xs font-mono text-mono-600 dark:text-mono-400 flex items-center justify-between">
               <span>Cognitive State: Non-Linear Flow</span>
-              <span class="text-mono-950 dark:text-mono-200 font-bold">100% Retained</span>
+              <span class="text-mono-950 dark:text-mono-200 font-bold">Not measured</span>
             </div>
           </div>
 
@@ -569,7 +569,7 @@
               </div>
 
               <!-- Textarea -->
-              <textarea id="playground-input" rows="7" class="w-full p-3.5 rounded-xl bg-mono-50 dark:bg-mono-950 border border-mono-200 dark:border-mono-800 text-xs font-mono text-mono-900 dark:text-mono-100 placeholder-mono-400 focus:outline-none focus:border-mono-400 dark:focus:border-mono-600 transition resize-none" placeholder="Paste or type any disordered brain dump, quick fragments, or rough notes here..."></textarea>
+              <textarea id="playground-input" aria-label="Your Speed-of-Thought Dump" rows="7" class="w-full p-3.5 rounded-xl bg-mono-50 dark:bg-mono-950 border border-mono-200 dark:border-mono-800 text-xs font-mono text-mono-900 dark:text-mono-100 placeholder-mono-400 focus:outline-none focus:border-mono-400 dark:focus:border-mono-600 transition resize-none" placeholder="Paste or type any disordered brain dump, quick fragments, or rough notes here..."></textarea>
 
               <button onclick="compilePlayground()" class="w-full py-3 rounded-xl bg-mono-950 text-white dark:bg-mono-100 dark:text-mono-950 font-bold text-xs font-mono hover:bg-black dark:hover:bg-white transition flex items-center justify-center gap-2 shadow-sm">
                 <i data-lucide="zap" class="w-3.5 h-3.5"></i>
@@ -789,7 +789,7 @@
                   <span class="text-[10px]">Auto-updates spec</span>
                 </div>
                 <div class="relative">
-                  <textarea id="interview-custom-input" rows="2" oninput="onCustomInterviewInput()" class="w-full p-2.5 text-xs font-mono rounded-lg bg-mono-50 dark:bg-mono-950 border border-mono-200 dark:border-mono-800 text-mono-900 dark:text-mono-100 placeholder-mono-400 focus:outline-none focus:border-mono-400 dark:focus:border-mono-600 transition resize-none" placeholder="Type or dictate a raw thought fragment..."></textarea>
+                  <textarea id="interview-custom-input" aria-label="Custom thought fragment" rows="2" oninput="onCustomInterviewInput()" class="w-full p-2.5 text-xs font-mono rounded-lg bg-mono-50 dark:bg-mono-950 border border-mono-200 dark:border-mono-800 text-mono-900 dark:text-mono-100 placeholder-mono-400 focus:outline-none focus:border-mono-400 dark:focus:border-mono-600 transition resize-none" placeholder="Type or dictate a raw thought fragment..."></textarea>
                 </div>
               </div>
 
@@ -858,11 +858,11 @@
             <div class="pt-3 border-t border-mono-200 dark:border-mono-800 grid grid-cols-3 gap-2 text-center">
               <div class="p-2 rounded-lg bg-mono-50 dark:bg-mono-950 border border-mono-200 dark:border-mono-800">
                 <span class="text-[9px] uppercase tracking-wider text-mono-500 block">Working Memory Gain</span>
-                <span class="text-xs font-bold text-mono-950 dark:text-white">+82% capacity</span>
+                <span class="text-xs font-bold text-mono-950 dark:text-white">not measured</span>
               </div>
               <div class="p-2 rounded-lg bg-mono-50 dark:bg-mono-950 border border-mono-200 dark:border-mono-800">
                 <span class="text-[9px] uppercase tracking-wider text-mono-500 block">Phonological Loop Saved</span>
-                <span class="text-xs font-bold text-mono-950 dark:text-white">~18.4s</span>
+                <span class="text-xs font-bold text-mono-950 dark:text-white">not measured</span>
               </div>
               <div class="p-2 rounded-lg bg-mono-50 dark:bg-mono-950 border border-mono-200 dark:border-mono-800">
                 <span class="text-[9px] uppercase tracking-wider text-mono-500 block">Em Dashes</span>
@@ -5742,7 +5742,7 @@ This curriculum eliminates passive lecture memorization. Students learn through 
           <img src="icons/icon-192.svg" alt="DxSkills Logo" class="w-7 h-7 rounded-lg shadow-sm border border-mono-200/80 dark:border-mono-800/80 flex-shrink-0">
           <h3 class="text-base font-bold text-mono-950 dark:text-white">Download DxSkills Bundle</h3>
         </div>
-        <button onclick="closeBundleModal()" class="p-1 rounded-lg hover:bg-mono-100 dark:hover:bg-mono-800 text-mono-500 hover:text-mono-950 dark:hover:text-white transition">
+        <button onclick="closeBundleModal()" aria-label="Close download bundle dialog" class="p-1 rounded-lg hover:bg-mono-100 dark:hover:bg-mono-800 text-mono-500 hover:text-mono-950 dark:hover:text-white transition">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
@@ -6991,6 +6991,7 @@ This curriculum eliminates passive lecture memorization. Students learn through 
         <input 
           type="text" 
           id="search-palette-input" 
+          aria-label="Search skills, templates, prompts, extensions" 
           placeholder="Search skills, templates, prompts, extensions... (e.g., 'dump', 'briefing', 'fr')" 
           class="w-full bg-transparent text-sm font-mono text-mono-950 dark:text-white placeholder-mono-400 focus:outline-none"
           oninput="handleSearchInput(this.value)"
@@ -7042,7 +7043,7 @@ This curriculum eliminates passive lecture memorization. Students learn through 
             <span class="text-xs text-mono-500 font-mono">Acoustic anchor (60 to 90 seconds) via Web Speech API</span>
           </div>
         </div>
-        <button onclick="closeAudioDigestModal()" class="text-mono-400 hover:text-mono-950 dark:hover:text-white transition">
+        <button onclick="closeAudioDigestModal()" aria-label="Close audio digest dialog" class="text-mono-400 hover:text-mono-950 dark:hover:text-white transition">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
       </div>
@@ -7134,7 +7135,7 @@ This curriculum eliminates passive lecture memorization. Students learn through 
             <span class="text-xs text-mono-500 font-mono">Lossless synchronization across Visual, Spoken, and Textual formats</span>
           </div>
         </div>
-        <button onclick="closeParityModal()" class="text-mono-400 hover:text-mono-950 dark:hover:text-white transition">
+        <button onclick="closeParityModal()" aria-label="Close parity audit dialog" class="text-mono-400 hover:text-mono-950 dark:hover:text-white transition">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
       </div>
