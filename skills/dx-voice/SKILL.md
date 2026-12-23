@@ -88,3 +88,20 @@ python3 skills/dx-voice/scripts/voice_transcribe.py --input transcript.txt
 # Transcribe an audio file with the same script (needs faster-whisper installed)
 python3 skills/dx-voice/scripts/voice_transcribe.py --input memo_0910.m4a
 ```
+
+---
+
+## Dyslexia Friendly Output Rules
+
+Every deliverable this skill produces follows the same reading rules, so a dyslexic reader can scan it fast and act on it without re-reading.
+
+1. **Decision first:** Put the answer, verdict, or next action in the first lines. Explanation and evidence come after, never before.
+2. **Short lines, short paragraphs:** One idea per sentence. Break long explanations into short paragraphs with clear headings.
+3. **Plain words:** Use the common word when it carries the same meaning. Define a technical term the first time it appears.
+4. **Consistent structure:** Keep the same section order and the same labels across documents, so the reader learns the shape once and reuses it.
+5. **Lists over walls of text:** Use numbered steps for actions and short bullets for options. Never bury an action inside a dense paragraph.
+6. **Numbers stay exact:** Copy names, dates, and figures character for character. Never round, guess, or fill a gap with a plausible value.
+7. **Read aloud friendly:** Write sentences that survive text to speech. Avoid nested clauses, stacked abbreviations, and punctuation tricks that a screen reader mangles.
+8. **One question at a time:** When input is missing, ask for the single most important piece first instead of sending a list of questions.
+9. **No filler:** Skip greetings, praise openers, and closing pleasantries in compiled output. Start at the substance and end at the last useful line.
+10. **Zero em dashes:** Use commas, periods, or parentheses instead. This holds for every output format, including email.
